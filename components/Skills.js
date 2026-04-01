@@ -7,6 +7,10 @@ const skillGroups = [
     skills: ['Data Structures & Algorithms', 'Operating Systems', 'Computer Networks', 'DBMS', 'OOP'],
   },
   {
+    category: 'Programming Languages',
+    skills: ['C', 'C++', 'Java', 'Javascript', 'Python'],
+  },
+  {
     category: 'Machine Learning',
     skills: ['Python', 'NumPy / Pandas', 'Scikit-learn', 'TensorFlow / Keras', 'Deep Learning', 'NLP Basics'],
   },
@@ -16,7 +20,7 @@ const skillGroups = [
   },
   {
     category: 'DevOps',
-    skills: ['Docker', 'Kubernetes', 'GitHub Actions', 'CI/CD Pipelines', 'Linux', 'AWS / GCP Basics'],
+    skills: ['Docker', 'Kubernetes', 'GitHub Actions', 'CI/CD Pipelines', 'Linux', 'AWS'],
   },
   {
     category: 'Tools & Others',
